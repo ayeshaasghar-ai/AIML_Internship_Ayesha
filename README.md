@@ -3,6 +3,7 @@
 **Name:** Ayesha
 **Track:** Beginner
 **Duration:** 10–19 December 2026
+**Platform:** Google Colab
 
 ## Tasks Completed
 
@@ -13,7 +14,7 @@
 
 ## Files Included
 
-- 4 Jupyter notebooks (Task01–Task04)
+- 4 Colab notebooks (.ipynb) — Task01 to Task04
 - student_clean.csv
 - X_train_scaled.csv, X_test_scaled.csv, y_train.csv, y_test.csv
 - Screenshots folder with all important outputs
