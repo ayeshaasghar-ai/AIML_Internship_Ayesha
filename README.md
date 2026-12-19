@@ -1,24 +1,78 @@
-# AI & ML Internship – Week 1 Submission
+# AI & Machine Learning Internship — Week 1
 
-**Name:** Ayesha
-**Track:** Beginner
-**Duration:** 10–19 December 2026
-**Platform:** Google Colab
+**Participant:** Ayesha 
+**Company:** QONKAR Technologies Pvt Ltd
+**Track:** Beginner    
+**Week 1 Duration:** 10 – 19 December 2026  
+**Platform:** Google Colab  
 
-## Tasks Completed
+---
 
-- **Task 01:** Loaded and explored student-mat.csv (395 rows, 33 columns). Identified G3 as the final grade and examined all column types.
-- **Task 02:** Checked missing values (none found), duplicate rows, data types, and outliers in absences and G3. Found 38 students with G3 = 0 and kept them as valid real results. Saved student_clean.csv.
-- **Task 03:** Created 7 charts (histogram, bar charts, boxplot, scatter, heatmap) and wrote 3 insights.
-- **Task 04:** Created pass_fail target, one-hot encoded text columns, removed G3 to avoid data leakage, split data 80/20 with random_state=42, scaled features with StandardScaler (fit on train only), and saved processed CSV files.
+## 📌 Overview
 
-## Files Included
+This repository contains my Week 1 submission for the AI & Machine Learning Internship (Beginner Track).  
+The goal of Week 1 was to build foundational skills in Python, data analysis, and data preprocessing using the **Student Performance Dataset (`student-mat.csv`)**.
 
-- 4 Colab notebooks (.ipynb) — Task01 to Task04
-- student_clean.csv
-- X_train_scaled.csv, X_test_scaled.csv, y_train.csv, y_test.csv
-- Screenshots folder with all important outputs
+All tasks were completed in **Google Colab** using **Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn**.
 
-## Tools Used
+---
 
-Python, Google Colab, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
+## ✅ Tasks Completed
+
+### 🔹 Task 01 — Data Loading & Exploration
+- Loaded `student-mat.csv` using `pd.read_csv(..., sep=";")`.
+- Explored dataset structure: **395 rows × 33 columns**.
+- Inspected first/last rows, column names, data types, and summary statistics.
+- Identified **G3** as the final grade (0–20 scale) and noted key influencing columns.
+
+### 🔹 Task 02 — Data Cleaning
+- Checked missing values across all columns (**none found**).
+- Checked for duplicate rows (**none found**).
+- Verified column data types.
+- Inspected outliers in `absences` and `G3` using `describe()` and boxplots.
+- Identified **38 students with G3 = 0** and retained them as valid real results (students who failed or did not sit the exam).
+- Saved the cleaned dataset as `student_clean.csv`.
+
+### 🔹 Task 03 — Data Visualization
+Created **7 charts** using Matplotlib and Seaborn:
+
+1. Histogram of final grade (G3)
+2. Bar chart of students by gender
+3. Bar chart of average G3 by study time
+4. Boxplot of G3 by past failures
+5. Scatter plot of G1 vs G3
+6. Correlation heatmap of numerical features
+7. *(Additional/Supporting visual for distribution & comparison)*
+
+Wrote **3 insights** based on the charts (e.g., strong G1–G3 correlation, impact of failures, study time relationship).
+
+### 🔹 Task 04 — Feature Engineering & Preprocessing
+- Created binary target column **`pass_fail`** (1 if G3 ≥ 10, else 0).
+- Encoded categorical columns using **one-hot encoding** (`pd.get_dummies(drop_first=True)`).
+- Separated features (`X`) and target (`y`).
+- **Removed G3 from X** to avoid **data leakage** (explained in notebook).
+- Split data into **80% train / 20% test** using `train_test_split(random_state=42)`.
+- Scaled numerical features with **StandardScaler** — fitted on training data only.
+- Saved processed files:
+  - `X_train_scaled.csv`
+  - `X_test_scaled.csv`
+  - `y_train.csv`
+  - `y_test.csv`
+
+---
+
+## 📁 Repository Structure (Week 1)
+
+```text
+Week1_Data_Analysis/
+├── Task01_Data_Exploration.ipynb
+├── Task02_Data_Cleaning.ipynb
+├── Task03_Visualization.ipynb
+├── Task04_Preprocessing.ipynb
+├── student_clean.csv
+├── student-mat.csv
+├── X_train_scaled.csv
+├── X_test_scaled.csv
+├── y_train.csv
+├── y_test.csv
+└── Screenshots/
