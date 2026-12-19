@@ -1,10 +1,10 @@
 # AI & Machine Learning Internship — Week 1
 
-**Participant:** Ayesha 
-**Company:** QONKAR Technologies Pvt Ltd  
-**Track:** Beginner        
-**Week 1 Duration:** 10 – 19 December 2026  
-**Platform:** Google Colab  
+**Participant:** Ayesha<br>
+**Company:** QONKAR Technologies Pvt Ltd<br>
+**Track:** Beginner<br>
+**Week 1 Duration:** 10 – 19 December 2026<br>
+**Platform:** Google Colab<br>
 
 ---
 
