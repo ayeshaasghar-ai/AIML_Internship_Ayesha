@@ -1,8 +1,8 @@
 # AI & Machine Learning Internship — Week 1
 
 **Participant:** Ayesha 
-**Company:** QONKAR Technologies Pvt Ltd
-**Track:** Beginner    
+**Company:** QONKAR Technologies Pvt Ltd  
+**Track:** Beginner        
 **Week 1 Duration:** 10 – 19 December 2026  
 **Platform:** Google Colab  
 
@@ -10,7 +10,8 @@
 
 ## 📌 Overview
 
-This repository contains my Week 1 submission for the AI & Machine Learning Internship (Beginner Track).  
+This repository contains my Week 1 submission for the AI & Machine Learning Internship (Beginner Track) conducted by **QONKAR Technologies Pvt Ltd**, hosted at **QUEST Nawabshah**, in collaboration with **Skill Set Go EduTech**.
+
 The goal of Week 1 was to build foundational skills in Python, data analysis, and data preprocessing using the **Student Performance Dataset (`student-mat.csv`)**.
 
 All tasks were completed in **Google Colab** using **Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn**.
@@ -35,14 +36,13 @@ All tasks were completed in **Google Colab** using **Pandas, NumPy, Matplotlib, 
 
 ### 🔹 Task 03 — Data Visualization
 Created **7 charts** using Matplotlib and Seaborn:
-
 1. Histogram of final grade (G3)
 2. Bar chart of students by gender
 3. Bar chart of average G3 by study time
 4. Boxplot of G3 by past failures
 5. Scatter plot of G1 vs G3
 6. Correlation heatmap of numerical features
-7. *(Additional/Supporting visual for distribution & comparison)*
+7. Supporting distribution/comparison chart
 
 Wrote **3 insights** based on the charts (e.g., strong G1–G3 correlation, impact of failures, study time relationship).
 
@@ -50,14 +50,11 @@ Wrote **3 insights** based on the charts (e.g., strong G1–G3 correlation, impa
 - Created binary target column **`pass_fail`** (1 if G3 ≥ 10, else 0).
 - Encoded categorical columns using **one-hot encoding** (`pd.get_dummies(drop_first=True)`).
 - Separated features (`X`) and target (`y`).
-- **Removed G3 from X** to avoid **data leakage** (explained in notebook).
+- **Removed G3 from X** to avoid **data leakage**.
 - Split data into **80% train / 20% test** using `train_test_split(random_state=42)`.
 - Scaled numerical features with **StandardScaler** — fitted on training data only.
 - Saved processed files:
-  - `X_train_scaled.csv`
-  - `X_test_scaled.csv`
-  - `y_train.csv`
-  - `y_test.csv`
+  - `X_train_scaled.csv`, `X_test_scaled.csv`, `y_train.csv`, `y_test.csv`
 
 ---
 
