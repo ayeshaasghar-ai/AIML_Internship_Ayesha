@@ -1,75 +1,100 @@
-# AI & Machine Learning Internship — Week 1
+# AI & Machine Learning Internship
 
-**Participant:** Ayesha<br>
-**Company:** QONKAR Technologies Pvt Ltd<br>
-**Track:** Beginner<br>
-**Week 1 Duration:** 10 – 19 December 2026<br>
-**Platform:** Google Colab<br>
+**Participant:** Ayesha  
+**Organization:** QONKAR Technologies Pvt Ltd  
+**Track:** Beginner  
+**Host Institution:** QUEST Nawabshah  
+**Collaboration:** Skill Set Go EduTech  
+**Platform:** Google Colab
 
----
+## About This Repository
 
-## 📌 Overview
+Welcome to my AI & Machine Learning Internship repository.
 
-This repository contains my Week 1 submission for the AI & Machine Learning Internship (Beginner Track) conducted by **QONKAR Technologies Pvt Ltd**, hosted at **QUEST Nawabshah**, in collaboration with **Skill Set Go EduTech**.
+This repository documents my practical learning journey throughout the internship. It contains weekly assignments, Jupyter notebooks, datasets, visualizations, model evaluations, and project documentation.
 
-The goal of Week 1 was to build foundational skills in Python, data analysis, and data preprocessing using the **Student Performance Dataset (`student-mat.csv`)**.
+The objective is to develop practical skills in Python, data science, data preprocessing, and machine learning through hands-on tasks.
 
-All tasks were completed in **Google Colab** using **Pandas, NumPy, Matplotlib, Seaborn, and Scikit-learn**.
+## Weekly Progress
 
----
+### Week 1: Data Analysis and Preprocessing
 
-## ✅ Tasks Completed
+**Focus:** Python, data exploration, data cleaning, visualization, and feature engineering.
 
-### 🔹 Task 01 — Data Loading & Exploration
-- Loaded `student-mat.csv` using `pd.read_csv(..., sep=";")`.
-- Explored dataset structure: **395 rows × 33 columns**.
-- Inspected first/last rows, column names, data types, and summary statistics.
-- Identified **G3** as the final grade (0–20 scale) and noted key influencing columns.
+Tasks completed:
 
-### 🔹 Task 02 — Data Cleaning
-- Checked missing values across all columns (**none found**).
-- Checked for duplicate rows (**none found**).
-- Verified column data types.
-- Inspected outliers in `absences` and `G3` using `describe()` and boxplots.
-- Identified **38 students with G3 = 0** and retained them as valid real results (students who failed or did not sit the exam).
-- Saved the cleaned dataset as `student_clean.csv`.
+- Task 01: Data Loading and Exploration
+- Task 02: Data Cleaning
+- Task 03: Data Visualization
+- Task 04: Feature Engineering and Preprocessing
 
-### 🔹 Task 03 — Data Visualization
-Created **7 charts** using Matplotlib and Seaborn:
-1. Histogram of final grade (G3)
-2. Bar chart of students by gender
-3. Bar chart of average G3 by study time
-4. Boxplot of G3 by past failures
-5. Scatter plot of G1 vs G3
-6. Correlation heatmap of numerical features
-7. Supporting distribution/comparison chart
+**Dataset:** Student Performance Dataset
 
-Wrote **3 insights** based on the charts (e.g., strong G1–G3 correlation, impact of failures, study time relationship).
+[View Week 1 Tasks](Week1_Data_Analysis/)
 
-### 🔹 Task 04 — Feature Engineering & Preprocessing
-- Created binary target column **`pass_fail`** (1 if G3 ≥ 10, else 0).
-- Encoded categorical columns using **one-hot encoding** (`pd.get_dummies(drop_first=True)`).
-- Separated features (`X`) and target (`y`).
-- **Removed G3 from X** to avoid **data leakage**.
-- Split data into **80% train / 20% test** using `train_test_split(random_state=42)`.
-- Scaled numerical features with **StandardScaler** — fitted on training data only.
-- Saved processed files:
-  - `X_train_scaled.csv`, `X_test_scaled.csv`, `y_train.csv`, `y_test.csv`
+### Week 2: Supervised Machine Learning
 
----
+**Focus:** Regression, classification, model evaluation, and visualization.
 
-## 📁 Repository Structure (Week 1)
+Tasks completed:
+
+- Task 05: Linear Regression
+- Task 06: Logistic Regression
+- Task 07: K-Nearest Neighbors (KNN)
+- Task 08: Decision Tree Classification
+
+**Datasets:** California Housing, Breast Cancer Wisconsin, Iris, and Wine.
+
+[View Week 2 Tasks](Week2_Supervised_Machine_Learning/)
+
+## Technologies and Tools
+
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+- Git and GitHub
+
+## Skills Developed
+
+- Data exploration and cleaning
+- Data visualization
+- Feature engineering and preprocessing
+- Regression and classification
+- Model training and evaluation
+- Performance metrics and confusion matrices
+- Understanding overfitting
+- Practical implementation of machine learning algorithms
+
+## Repository Structure
 
 ```text
-Week1_Data_Analysis/
-├── Task01_Data_Exploration.ipynb
-├── Task02_Data_Cleaning.ipynb
-├── Task03_Visualization.ipynb
-├── Task04_Preprocessing.ipynb
-├── student_clean.csv
-├── student-mat.csv
-├── X_train_scaled.csv
-├── X_test_scaled.csv
-├── y_train.csv
-├── y_test.csv
-└── Screenshots/
+AIML_Internship_Ayesha/
+│
+├── README.md
+│
+├── Week1_Data_Analysis/
+│   ├── README.md
+│   ├── Task01_Data_Exploration.ipynb
+│   ├── Task02_Data_Cleaning.ipynb
+│   ├── Task03_Visualization.ipynb
+│   └── Task04_Preprocessing.ipynb
+│
+└── Week2_Supervised_Machine_Learning/
+    ├── README.md
+    ├── Task05_Linear_Regression.ipynb
+    ├── Task06_Logistic_Regression.ipynb
+    ├── Task07_KNN_Classification.ipynb
+    ├── Task08_Decision_Tree.ipynb
+    └── Screenshots/
+```
+
+## Author
+
+**Ayesha**
+---
+
+*Continuously learning, building, and exploring Artificial Intelligence and Machine Learning.*
