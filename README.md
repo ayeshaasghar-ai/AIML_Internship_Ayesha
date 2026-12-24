@@ -2,9 +2,7 @@
 
 **Participant:** Ayesha  
 **Organization:** QONKAR Technologies Pvt Ltd  
-**Track:** Beginner  
-**Host Institution:** QUEST Nawabshah  
-**Collaboration:** Skill Set Go EduTech  
+**Track:** Beginner   
 **Platform:** Google Colab
 
 ## About This Repository
